@@ -1,0 +1,7 @@
+build*/
+*.o
+*.user
+moc_*
+ui_*.h
+Makefile
+.qmake.stash
